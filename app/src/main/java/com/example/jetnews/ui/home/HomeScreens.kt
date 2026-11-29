@@ -41,6 +41,7 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.Button
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -420,6 +421,21 @@ private fun PostList(
                 )
             }
         }
+        item {                                                        // NUEVO
+            val context = LocalContext.current                        // NUEVO
+            Button(                                                   // NUEVO
+                onClick = {                                           // NUEVO
+                    Toast.makeText(                                   // NUEVO
+                        context,                                      // NUEVO
+                        R.string.app_modificada,                      // NUEVO
+                        Toast.LENGTH_SHORT,                           // NUEVO
+                    ).show()                                          // NUEVO
+                },                                                    // NUEVO
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp), // NUEVO
+            ) {                                                       // NUEVO
+                Text(stringResource(R.string.app_modificada))         // NUEVO
+            }                                                         // NUEVO
+        }                                                             // NUEVO
         item { PostListTopSection(postsFeed.highlightedPost, onPostTapped) }
         if (postsFeed.recommendedPosts.isNotEmpty()) {
             item {

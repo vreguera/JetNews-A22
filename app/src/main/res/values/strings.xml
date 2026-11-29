@@ -32,6 +32,7 @@
     <string name="close">Close</string>
 
     <!-- Home Screen -->
+    <string name="app_modificada">App modificada</string>
     <string name="home_title">Home</string>
     <string name="home_tap_to_load_content">Tap to load content</string>
     <string name="home_top_section_title">Top stories for you</string>
